@@ -58,7 +58,7 @@ Every script is run from the repo root, e.g. `python tools/auroc.py`.
 1. Clone the repo:
 
    ```sh
-   git clone <repo-url> tango-tba-experiments
+   git clone git@github.com:ash-whut/tango.git
    ```
 
 2. Move into it:
