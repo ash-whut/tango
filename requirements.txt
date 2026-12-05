@@ -1,0 +1,22 @@
+datasets==5.2.0
+pandas==3.1.1
+
+# Translation (Opus-MT runs through torch + transformers)
+torch==2.14.1
+transformers==5.24.0
+sentencepiece
+sacremoses
+googletrans==4.0.2
+
+# Experiment 2 metrics (BLEU, METEOR, ROUGE-1, embedding similarity)
+nltk
+rouge
+sentence-transformers
+
+# Analysis tables and figures (scikit-learn for AUROC, scipy for Spearman)
+matplotlib
+scikit-learn
+scipy
+
+# Classifier (DeBERTa-v3's tokenizer also needs sentencepiece, listed above)
+protobuf
