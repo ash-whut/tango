@@ -54,12 +54,30 @@ Every script is run from the repo root, e.g. `python tools/auroc.py`.
 - **Anaconda**. Follow the official install guide for your operating system: https://www.anaconda.com/docs/getting-started/installation
 - **A Hugging Face account with access to `meta-llama/Llama-3.2-1B`**, which is gated. Needed for scoring the models using this LLM judge. See [Hugging Face access](#hugging-face-access) below.
 
-### Install
+### Get the project
+
+Use **one** of the two options below. Both end with you inside the project folder, `tango/`.
+
+#### Option A: from the ZIP file
+
+1. Unzip the file (or extract it with your file manager):
+
+   ```bash
+   unzip tango_submission.zip
+   ```
+
+2. Move into the project folder:
+
+   ```bash
+   cd tango
+   ```
+
+#### Option B: from GitHub
 
 1. Clone the repo:
 
    ```bash
-   git clone git@github.com:ash-whut/tango.git
+   git clone https://github.com/ash-whut/tango.git
    ```
 
 2. Move into it:
@@ -68,14 +86,18 @@ Every script is run from the repo root, e.g. `python tools/auroc.py`.
    cd tango
    ```
 
-3. Create and activate a conda environment (Python 3.11):
+### Install
+
+Run these from inside the `tango/` folder, whichever option you used above.
+
+1. Create and activate a conda environment (Python 3.11):
 
    ```bash
    conda create -n tango-tba python=3.11
    conda activate tango-tba
    ```
 
-4. Install the requirements:
+2. Install the requirements:
 
    ```bash
    pip install -r requirements.txt
