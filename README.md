@@ -63,7 +63,7 @@ Use **one** of the two options below. Both end with you inside the project folde
 1. Unzip the file (or extract it with your file manager):
 
    ```bash
-   unzip tango_submission.zip
+   unzip tango.zip
    ```
 
 2. Move into the project folder:
